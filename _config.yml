@@ -1,0 +1,7 @@
+# Site settings. Change support_email to your real support address; every page picks it up.
+title: Pilltide
+description: Calm medication and supplement reminders. Private by design.
+support_email: pilltide.app@gmail.com
+developer: Pilltide   # shown in the footer copyright line
+exclude:
+  - README.md
