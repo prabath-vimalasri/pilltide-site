@@ -4,19 +4,18 @@ title: Privacy Policy
 ---
 # Privacy Policy
 
-<p class="updated">Last updated: 21 December 2026</p>
+<p class="updated">Last updated: 25 December 2026</p>
 
 Pilltide is designed so that your health information stays yours.
 
 **What we collect:** Nothing. Pilltide has no accounts, no servers, no advertising and no analytics. We
 (the developer) never receive your medications, schedules, dose history or any other information.
 
-**Where your data lives:** On your device. If you turn on "Sync with iCloud", your data is also stored in
-your own private iCloud account using Apple's CloudKit, so it can appear on your other devices. That data
-is governed by Apple's privacy policy and is not accessible to us. You can turn sync off in Settings.
+**Where your data lives:** On your device. Pilltide does not sync your data to iCloud or any other
+service. If you back up your whole iPhone with Apple's iCloud Backup or a computer, that backup can include
+Pilltide's data. It is governed by Apple's privacy policy and is not accessible to us.
 
-**Photos:** If you add a photo of a pill, it is stored with that medication on your device (and in
-your private iCloud if sync is on). The camera and photo library are only used when you choose to
+**Photos:** If you add a photo of a pill, it is stored with that medication on your device. The camera and photo library are only used when you choose to
 add a photo.
 
 **Backups and exports:** When you export a backup file or a CSV of your history, the file is created on
@@ -35,8 +34,7 @@ Apple's own terms.
 
 **Children:** Pilltide is not directed at children under 13 and collects no data from anyone.
 
-**Deleting your data:** Delete medications in the app, or delete the app. To remove synced data, turn off
-iCloud sync and delete Pilltide's data in Settings → [your name] → iCloud → Manage Account Storage.
+**Deleting your data:** Delete medications in the app, or delete the app.
 
 **Contact:** Questions about privacy? Email [{{ site.support_email }}](mailto:{{ site.support_email }}).
 
